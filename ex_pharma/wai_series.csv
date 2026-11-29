@@ -1,46 +1,46 @@
 series,name,group,frequency,r2,loading,loading_lo,loading_hi
-hotel_nights,Hotel Overnight Stays,Consumption,12,0.7142,0.4606,0.4189,0.5036
-ch.fso.rtt.ind.r.noga0801.sa,Retail Sales - Total,Consumption,12,0.1299,0.2093,0.1444,0.2727
-stat_einkauf,Non-Online Retail Sales - Swiss-Wide Volume in CHF,Consumption,48,0.0693,0.0736,0.0497,0.0971
-anz_kktrans_ch,In-Person Card Payments - Swiss-Wide Count,Consumption,48,0.0578,0.0665,0.0436,0.0899
-trendecon,Google Search Index - Perceived Economic Situation,Consumption,48,0.0038,0.0265,0.0014,0.0515
-brent_oil,Brent Crude Oil Spot Price,Financial markets,48,0.0997,0.1538,0.1217,0.1857
-SWISSMI,Swiss Market Index (SMI) ,Financial markets,48,0.0119,0.0533,0.019,0.0872
-VIX,Volatility Index (VIX) - Weekly Change,Financial markets,48,0.0078,-0.0421,-0.0782,-0.0057
-chf_neer,Nominal Effective CHF Exchange Rate Index,Financial markets,48,0.0048,-0.0316,-0.0659,0.0023
+hotel_nights,Hotel Overnight Stays,Consumption,12,0.6065,1.5504,1.3787,1.7192
+ch.fso.rtt.ind.r.noga0801.sa,Retail Sales - Total,Consumption,12,0.0712,0.1833,0.107,0.2605
+stat_einkauf,Non-Online Retail Sales - Swiss-Wide Volume in CHF,Consumption,48,0.0394,0.052,0.0299,0.0741
+anz_kktrans_ch,In-Person Card Payments - Swiss-Wide Count,Consumption,48,0.0344,0.0513,0.0289,0.0737
+trendecon,Google Search Index - Perceived Economic Situation,Consumption,48,0.003,0.0165,3e-04,0.0327
+brent_oil,Brent Crude Oil Spot Price,Financial markets,48,0.0674,0.0955,0.0721,0.1181
+SWISSMI,Swiss Market Index (SMI) ,Financial markets,48,0.0094,0.033,0.0112,0.0546
+VIX,Volatility Index (VIX) - Weekly Change,Financial markets,48,0.0039,-0.022,-0.0475,0.0032
+chf_neer,Nominal Effective CHF Exchange Rate Index,Financial markets,48,0.0037,-0.0185,-0.0399,0.0032
 ch.seco.gdp.real.gdp.ssa,Pharma adjusted real GDP (without chemicals and pharma - NOGA 19-21),GDP (target),4,1,1,1,1
-ch.ozd.e.wa.index.re.d11,Switzerland - Export: Total 1 without pharmaceuticals (SITC 54) - Nominal SA,International trade,12,0.375,0.39,0.3359,0.4432
-ch.ozd.i.wa.index.re.d11,Switzerland - Import: Total - Nominal SA Deflated by the Import Price Index,International trade,12,0.0739,0.1669,0.1018,0.2314
-Lkw-Maut-Fahrleistungsindex_DE,Truck-Toll Mileage Index - Germany,International trade,48,0.0377,0.0785,0.0504,0.107
-rhine_cargo,Swiss Rhine Ports - Total Cargo Handled,International trade,12,0,-0.0026,-0.0695,0.0656
-unemployed,Registered Unemployed,Labour market,12,0.2414,-0.2549,-0.2842,-0.2254
-jobtracker_total,Online Job Postings - Swiss Job Tracker Total Index,Labour market,48,0.2132,0.1362,0.0993,0.1728
-Arbeitsmarkt,Google Search Index - Perceived Labour Market Situation,Labour market,48,0.0013,0.0155,-0.0142,0.0454
-zrh_airport_arrivals,Total Flight Arrivals - Zurich Airport,Mobility,48,0.5375,0.213,0.1873,0.2389
-oev_freq_hardbruecke,Public Transport Passenger Frequency - Zurich Hardbruecke,Mobility,48,0.078,0.0753,0.0455,0.105
-aufkommen_miv,Private Transport Frequency - Important Counting Stations - Zurich,Mobility,48,0.0414,0.076,0.0525,0.0991
-traffic_PW,Passenger Car Frequency - Counting Stations on Major Swiss Motorways,Mobility,48,0.0397,0.0843,0.0572,0.1115
-term_spread,Term Spread - 10-Year Confederation Yield minus SARON - Monthly Change,Money and interest rates,12,0.0041,-0.027,-0.0888,0.035
-sight_deposits,Sight Deposits of Domestic Banks at the SNB,Money and interest rates,48,0.0013,-0.0125,-0.0557,0.0311
-snb_policy_rate,SNB Policy Rate - Weekly Change,Money and interest rates,48,0,-0.001,-0.0357,0.0336
-ch.kof.bts_total.ng08.fx.q_ql_ass_bs.balance.d11,Business Situation Assessment - All Industries,Output and production,12,0.2755,0.2207,0.1628,0.2781
-ch.kof.dlu.ng08.fx.q_ql_ass_bs.balance.d11,Business Situation Assessment - Other Services,Output and production,12,0.2717,0.216,0.1535,0.2775
-ch.kof.bau.ng08.fx.q_ql_ass_bs.balance.d11,Business Situation Assessment - Construction,Output and production,12,0.174,0.2071,0.1483,0.2654
-ch.kof.aiu.ng08.fx.q_ql_ass_bs.balance.d11,Business Situation Assessment - Project Engineering,Output and production,12,0.1626,0.2065,0.1512,0.2619
-ch.kof.fvu.ng08.fx.q_ql_ass_bs.balance.d11,Business Situation Assessment - Finance & Insurance,Output and production,12,0.1051,0.1313,0.07,0.1908
-bankruptcies_ch,Bankruptcy Openings - Switzerland,Output and production,48,0.0785,0.0891,0.0554,0.1234
-SWPMIPROQ,Purchasing Managers Index - Manufacturing Sector - Output,Output and production,12,0.0549,0.0731,0.0345,0.1109
-ch.kof.inu.ng08.fx.q_ql_ass_bs.balance.d11,Business Situation Assessment - Manufacturing,Output and production,12,0.0494,0.0951,0.033,0.1562
-SWPMIORDQ,Purchasing Managers Index - Manufacturing Sector - Backlog of Orders,Output and production,12,0.0314,0.0442,0.0146,0.0741
-ch.kof.dhu.ng08.fx.q_ql_ass_bs.balance.d11,Business Situation Assessment - Retail Trade,Output and production,12,0.0244,0.0841,0.0251,0.1422
-SWPURCHSQ,Purchasing Managers Index - Manufacturing Sector,Output and production,12,0.0174,0.0286,0.0075,0.0496
-traffic_LW,Truck Frequency - Counting Stations on Major Swiss Motorways,Output and production,48,0.0091,0.0396,0.0152,0.0636
-electricity_out,Energy Consumed by Swiss End Users,Output and production,48,0.0062,0.0321,0.0072,0.0573
-air_pm10,Particulate Matter PM10 - City of Zurich,Output and production,48,0.0016,-0.0186,-0.0389,0.0015
-electricity_export,Physical Electricity Exports - All Borders,Output and production,48,0.0014,0.0112,-0.0144,0.0369
-electricity_in,Energy Production in Switzerland,Output and production,48,0.0011,0.0127,-0.0141,0.0393
-electricity_import,Physical Electricity Imports - All Borders,Output and production,48,3e-04,0.0056,-0.0201,0.0308
-air_no2,Nitrogen Dioxide - Nine Swiss Cities,Output and production,48,0,-0.0017,-0.0211,0.0176
-SWPROPRCE,Producer Prices Index,Prices,12,0.0185,0.0497,-0.0109,0.1104
-SWCONPRCE,Consumer Price Index - Total,Prices,12,0.0066,0.0345,-0.0257,0.0956
-SWCPCOREF,Consumer Price Index - Excl. Energy - Fresh & Seasonal Products,Prices,12,0.0016,-0.0252,-0.0845,0.0352
+ch.ozd.e.wa.index.re.d11,Switzerland - Export: Total 1 without pharmaceuticals (SITC 54) - Nominal SA,International trade,12,0.3517,0.3096,0.2668,0.3517
+ch.ozd.i.wa.index.re.d11,Switzerland - Import: Total - Nominal SA Deflated by the Import Price Index,International trade,12,0.0564,0.0957,0.0539,0.1368
+Lkw-Maut-Fahrleistungsindex_DE,Truck-Toll Mileage Index - Germany,International trade,48,0.0266,0.0468,0.0279,0.0657
+rhine_cargo,Swiss Rhine Ports - Total Cargo Handled,International trade,12,1e-04,-0.0025,-0.0439,0.0387
+unemployed,Registered Unemployed,Labour market,12,0.246,-0.2073,-0.2301,-0.184
+jobtracker_total,Online Job Postings - Swiss Job Tracker Total Index,Labour market,48,0.2116,0.1083,0.0798,0.1364
+Arbeitsmarkt,Google Search Index - Perceived Labour Market Situation,Labour market,48,0.0011,0.0107,-0.0109,0.0322
+zrh_airport_arrivals,Total Flight Arrivals - Zurich Airport,Mobility,48,0.4951,0.3316,0.2903,0.3716
+oev_freq_hardbruecke,Public Transport Passenger Frequency - Zurich Hardbruecke,Mobility,48,0.0562,0.0508,0.0276,0.0739
+aufkommen_miv,Private Transport Frequency - Important Counting Stations - Zurich,Mobility,48,0.0265,0.0436,0.0275,0.0599
+traffic_PW,Passenger Car Frequency - Counting Stations on Major Swiss Motorways,Mobility,48,0.0251,0.0467,0.0282,0.0647
+term_spread,Term Spread - 10-Year Confederation Yield minus SARON - Monthly Change,Money and interest rates,12,0.0018,-0.012,-0.053,0.0287
+sight_deposits,Sight Deposits of Domestic Banks at the SNB,Money and interest rates,48,0.0017,-0.0104,-0.0376,0.0174
+snb_policy_rate,SNB Policy Rate - Weekly Change,Money and interest rates,48,0,-7e-04,-0.0206,0.0193
+ch.kof.bts_total.ng08.fx.q_ql_ass_bs.balance.d11,Business Situation Assessment - All Industries,Output and production,12,0.327,0.2843,0.2188,0.3478
+ch.kof.dlu.ng08.fx.q_ql_ass_bs.balance.d11,Business Situation Assessment - Other Services,Output and production,12,0.3153,0.3927,0.2852,0.4955
+ch.kof.bau.ng08.fx.q_ql_ass_bs.balance.d11,Business Situation Assessment - Construction,Output and production,12,0.2087,0.1999,0.1519,0.2476
+ch.kof.aiu.ng08.fx.q_ql_ass_bs.balance.d11,Business Situation Assessment - Project Engineering,Output and production,12,0.1875,0.1872,0.1418,0.2324
+ch.kof.fvu.ng08.fx.q_ql_ass_bs.balance.d11,Business Situation Assessment - Finance & Insurance,Output and production,12,0.0958,0.0917,0.0492,0.1344
+SWPMIPROQ,Purchasing Managers Index - Manufacturing Sector - Output,Output and production,12,0.0685,0.0576,0.0301,0.0856
+ch.kof.inu.ng08.fx.q_ql_ass_bs.balance.d11,Business Situation Assessment - Manufacturing,Output and production,12,0.0625,0.0815,0.0372,0.126
+bankruptcies_ch,Bankruptcy Openings - Switzerland,Output and production,48,0.0618,0.0586,0.034,0.0835
+SWPMIORDQ,Purchasing Managers Index - Manufacturing Sector - Backlog of Orders,Output and production,12,0.039,0.0333,0.0116,0.0549
+ch.kof.dhu.ng08.fx.q_ql_ass_bs.balance.d11,Business Situation Assessment - Retail Trade,Output and production,12,0.0261,0.0595,0.022,0.0969
+SWPURCHSQ,Purchasing Managers Index - Manufacturing Sector,Output and production,12,0.021,0.0205,0.0053,0.0359
+traffic_LW,Truck Frequency - Counting Stations on Major Swiss Motorways,Output and production,48,0.0063,0.0224,0.007,0.0379
+electricity_out,Energy Consumed by Swiss End Users,Output and production,48,0.0048,0.0192,0.0028,0.0357
+air_pm10,Particulate Matter PM10 - City of Zurich,Output and production,48,0.001,-0.0099,-0.0229,0.0031
+electricity_export,Physical Electricity Exports - All Borders,Output and production,48,7e-04,0.0055,-0.0109,0.0222
+electricity_in,Energy Production in Switzerland,Output and production,48,5e-04,0.0059,-0.0115,0.0235
+electricity_import,Physical Electricity Imports - All Borders,Output and production,48,3e-04,0.0037,-0.0134,0.0206
+air_no2,Nitrogen Dioxide - Nine Swiss Cities,Output and production,48,0,-7e-04,-0.0133,0.0119
+SWPROPRCE,Producer Prices Index,Prices,12,0.0291,0.0483,0.0074,0.089
+SWCONPRCE,Consumer Price Index - Total,Prices,12,0.0106,0.0332,-0.0081,0.0741
+SWCPCOREF,Consumer Price Index - Excl. Energy - Fresh & Seasonal Products,Prices,12,6e-04,-0.0148,-0.0568,0.0269
