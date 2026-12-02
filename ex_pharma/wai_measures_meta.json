@@ -1,10 +1,18 @@
 {
   "vintage_date": "2026-11-28",
-  "run_timestamp": "2026-11-29T23:38:10Z",
+  "run_timestamp": "2026-12-02T19:31:28Z",
   "mfbdfm_version": "0.2.0.9000",
   "contributions_unit": "percentage points of wai_qoq (annualised quarter-on-quarter growth, %)",
   "news_unit": "percentage points of the annualised quarterly GDP nowcast",
   "loading_scale": "standardised series",
   "components": ["Consumption", "Financial markets", "GDP (target)", "International trade", "Labour market", "Mobility", "Money and interest rates", "Output and production", "parameter_uncertainty", "Prices", "trend"],
-  "news_available": false
+  "news_available": true,
+  "news_period": "2026-07-07",
+  "news_nowcast_old": 2.5516,
+  "news_nowcast_new": 2.5493,
+  "news_old_vintage": "2026-11-28",
+  "news_new_obs": 22,
+  "news_periods": ["2026-07-07", "2026-10-07"],
+  "news_nowcasts_old": [2.5516, 0.7265],
+  "news_nowcasts_new": [2.5493, 0.9273]
 }

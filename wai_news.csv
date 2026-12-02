@@ -1,19 +1,21 @@
 period,component,impact
-2026-07-07,International trade,-0.0062
-2026-07-07,Consumption,-0.0048
-2026-07-07,Financial markets,-0.003
-2026-07-07,Output and production,0.0014
-2026-07-07,Labour market,-3e-04
-2026-07-07,Mobility,-3e-04
+2026-07-07,Consumption,0.017
+2026-07-07,Output and production,-0.0164
+2026-07-07,Prices,-0.0014
+2026-07-07,Mobility,-0.0013
+2026-07-07,Labour market,2e-04
+2026-07-07,Financial markets,-2e-04
+2026-07-07,Pharma,0
 2026-07-07,Money and interest rates,0
+2026-07-07,International trade,0
 2026-07-07,GDP (target),0
-2026-07-07,Prices,0
-2026-10-07,Consumption,-0.3392
-2026-10-07,Financial markets,-0.2413
-2026-10-07,International trade,0.1107
-2026-10-07,Output and production,0.1101
-2026-10-07,Labour market,-0.0558
-2026-10-07,Mobility,-0.0022
-2026-10-07,Money and interest rates,3e-04
+2026-10-07,Consumption,0.1883
+2026-10-07,Output and production,0.0684
+2026-10-07,Mobility,-0.0451
+2026-10-07,Prices,-0.0226
+2026-10-07,Financial markets,-0.0056
+2026-10-07,Labour market,0.0034
+2026-10-07,Pharma,0.0016
+2026-10-07,Money and interest rates,-0.0012
+2026-10-07,International trade,0
 2026-10-07,GDP (target),0
-2026-10-07,Prices,0
