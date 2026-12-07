@@ -21,13 +21,14 @@ published.
 
 ## 2026-12-07
 
-- **Presentation** — "Data to" names the last day of the latest week: the 7th,
-  15th, 22nd or 30th (the end of February in February), when the weekly update
-  runs the day after. It used to give the label the data files carry for the
-  week, the 7th, 14th, 21st or 28th, so the update on 1 December, with data
-  through 30 November, read "Data to 2026-11-28". The same holds for the news
-  chart and table and the input series caption. The data files and the chart
-  axes keep their labels.
+- **Presentation** — "Data to" names the last day of the latest week. The model's
+  weeks are now days 1-7, 8-14, 15-21 and 22 to the end of the month, as the paper
+  describes (mfbdfm #192), and the weekly update runs the day after each ends. The
+  data files label the last week of a month the 28th, so "data to" gives the
+  month's last day for it. Before this change, the update of 1 December, with data
+  through 30 November, read "Data to 2026-11-28". The same holds for the news chart
+  and table and the input series caption. The data files and the chart axes keep
+  their labels.
 
 ## 2026-11-25
 

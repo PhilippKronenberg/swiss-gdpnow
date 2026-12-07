@@ -908,17 +908,16 @@ footer .feedback { margin-top: 8px; font-size: 0.95rem; color: var(--text-second
     return out;
   }
 
-  // The last day of the week a date in the data stands for. The data label the
-  // weeks of the model's 48-week grid the 7th, 14th, 21st and 28th, but the weeks
-  // are the 1st-7th, 8th-15th, 16th-22nd and 23rd-30th (the 31st opens the next
-  // month's first week), and the weekly run starts the day after each ends. "Data
-  // to" names that last day, so it matches the run. Other dates pass unchanged.
+  // The last day of the week a date in the data stands for. The model's 48-week
+  // grid splits each month into days 1-7, 8-14, 15-21 and 22 to the end (mfbdfm
+  // #192), and the data label the weeks the 7th, 14th, 21st and 28th. The last
+  // week runs to the end of the month, and the weekly run starts the day after it,
+  // so "data to" gives the month's last day for it. Other dates pass unchanged.
   function weekEnd(label) {
-    var m = /^(\d{4})-(\d{2})-(07|14|21|28)$/.exec(label);
+    var m = /^(\d{4})-(\d{2})-28$/.exec(label);
     if (!m) return label;
     var last = new Date(Date.UTC(Number(m[1]), Number(m[2]), 0)).getUTCDate();
-    var d = { "07": 7, "14": 15, "21": 22, "28": Math.min(30, last) }[m[3]];
-    return m[1] + "-" + m[2] + "-" + (d < 10 ? "0" : "") + d;
+    return m[1] + "-" + m[2] + "-" + last;
   }
 
   // The quarter-on-quarter columns are annualised, ((1 + q)^4 - 1) * 100. Undoing
