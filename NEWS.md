@@ -19,6 +19,16 @@ they can be found quickly:
 Anything unmarked is repository infrastructure and does not affect what is
 published.
 
+## 2026-12-07
+
+- **Presentation** — "Data to" names the last day of the latest week: the 7th,
+  15th, 22nd or 30th (the end of February in February), when the weekly update
+  runs the day after. It used to give the label the data files carry for the
+  week, the 7th, 14th, 21st or 28th, so the update on 1 December, with data
+  through 30 November, read "Data to 2026-11-28". The same holds for the news
+  chart and table and the input series caption. The data files and the chart
+  axes keep their labels.
+
 ## 2026-11-25
 
 - **Presentation** — A **Frequency** switch (Weekly / Monthly / Quarterly) on the

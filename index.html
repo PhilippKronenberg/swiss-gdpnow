@@ -908,6 +908,19 @@ footer .feedback { margin-top: 8px; font-size: 0.95rem; color: var(--text-second
     return out;
   }
 
+  // The last day of the week a date in the data stands for. The data label the
+  // weeks of the model's 48-week grid the 7th, 14th, 21st and 28th, but the weeks
+  // are the 1st-7th, 8th-15th, 16th-22nd and 23rd-30th (the 31st opens the next
+  // month's first week), and the weekly run starts the day after each ends. "Data
+  // to" names that last day, so it matches the run. Other dates pass unchanged.
+  function weekEnd(label) {
+    var m = /^(\d{4})-(\d{2})-(07|14|21|28)$/.exec(label);
+    if (!m) return label;
+    var last = new Date(Date.UTC(Number(m[1]), Number(m[2]), 0)).getUTCDate();
+    var d = { "07": 7, "14": 15, "21": 22, "28": Math.min(30, last) }[m[3]];
+    return m[1] + "-" + m[2] + "-" + (d < 10 ? "0" : "") + d;
+  }
+
   // The quarter-on-quarter columns are annualised, ((1 + q)^4 - 1) * 100. Undoing
   // that gives the quarterly rate as SECO reports GDP. It is monotonic, so the
   // band's bounds map to the band's bounds.
@@ -1822,7 +1835,7 @@ footer .feedback { margin-top: 8px; font-size: 0.95rem; color: var(--text-second
     var comps = orderComps(Object.keys(seen));
     if (newsChart) { newsChart.destroy(); newsChart = null; }
     document.getElementById("news-box").style.height = "380px";
-    var labels = ups.map(function (u) { return u.date; });
+    var labels = ups.map(function (u) { return weekEnd(u.date); });
     var sets = comps.map(function (c) {
       return { type: "bar", label: compStyle(c).label,
                data: ups.map(function (u) { return c in u.values ? u.values[c] : 0; }),
@@ -1875,14 +1888,14 @@ footer .feedback { margin-top: 8px; font-size: 0.95rem; color: var(--text-second
     document.getElementById("news-chart").setAttribute("aria-label",
       "Stacked bar chart of the news in each weekly update for the " + name + " nowcast, " +
       ups.length + " update" + (ups.length === 1 ? "" : "s") +
-      (ups.length ? " from " + ups[0].date + " to " + ups[ups.length - 1].date +
+      (ups.length ? " from " + weekEnd(ups[0].date) + " to " + weekEnd(ups[ups.length - 1].date) +
         ", with the nowcast moving from " + fmt(ups[0].old) + "% to " + fmt(ups[ups.length - 1].new) + "%" : "") +
       ". The same numbers are available from the News table checkbox below.");
     document.querySelector("#news-table thead").innerHTML =
       "<tr><th>Update (data to)</th><th>Nowcast before</th><th>Nowcast after</th><th>Revision</th>" +
       comps.map(function (c) { return "<th>" + esc(compStyle(c).label) + "</th>"; }).join("") + "</tr>";
     document.querySelector("#news-table tbody").innerHTML = ups.map(function (u) {
-      return "<tr><td>" + u.date + "</td><td>" + fmt(u.old) + "%</td><td>" + fmt(u.new) + "%</td><td>" +
+      return "<tr><td>" + weekEnd(u.date) + "</td><td>" + fmt(u.old) + "%</td><td>" + fmt(u.new) + "%</td><td>" +
         fmtSigned(u.new - u.old) + "</td>" + comps.map(function (c) {
           return "<td>" + (c in u.values ? fmtSigned(u.values[c]) : "–") + "</td>";
         }).join("") + "</tr>";
@@ -2187,7 +2200,7 @@ footer .feedback { margin-top: 8px; font-size: 0.95rem; color: var(--text-second
                               "loading", "loading_lo", "loading_hi"], "wai_series.csv");
         var shown = seriesRows.filter(function (r) { return !isAnchor(r); }).length;
         document.getElementById("series-caption").textContent =
-          shown + " input series, coloured by group. Data to " + rows[rows.length - 1].date + ".";
+          shown + " input series, coloured by group. Data to " + weekEnd(rows[rows.length - 1].date) + ".";
         panel.hidden = false;
         renderSeries();
         renderSeriesTable();
@@ -2681,10 +2694,10 @@ footer .feedback { margin-top: 8px; font-size: 0.95rem; color: var(--text-second
         b.textContent = meta.sample_note || "This page is showing synthetic sample data, not Swiss GDPNow.";
         b.hidden = false;
       }
-      // The latest week in the data, not wai_meta.json's vintage_date: that is
-      // the end of the current week period, the model's evaluation date, and can
-      // lie days ahead of the last observation.
-      var asof = rows[rows.length - 1].date;
+      // The last day of the latest week in the data, not wai_meta.json's
+      // vintage_date: that is the end of the current week period, the model's
+      // evaluation date, and can lie days ahead of the last observation.
+      var asof = weekEnd(rows[rows.length - 1].date);
       document.getElementById("asof").textContent =
         "Data to " + asof;
       document.getElementById("foot-meta").textContent =
