@@ -19,6 +19,17 @@ they can be found quickly:
 Anything unmarked is repository infrastructure and does not affect what is
 published.
 
+## 2026-12-07
+
+- **Presentation** — "Data to" names the last day of the latest week. The model's
+  weeks are now days 1-7, 8-14, 15-21 and 22 to the end of the month, as the paper
+  describes (mfbdfm #192), and the weekly update runs the day after each ends. The
+  data files label the last week of a month the 28th, so "data to" gives the
+  month's last day for it. Before this change, the update of 1 December, with data
+  through 30 November, read "Data to 2026-11-28". The same holds for the news chart
+  and table and the input series caption. The data files and the chart axes keep
+  their labels.
+
 ## 2026-11-25
 
 - **Presentation** — A **Frequency** switch (Weekly / Monthly / Quarterly) on the
