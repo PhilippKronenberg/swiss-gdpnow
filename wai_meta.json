@@ -1,12 +1,12 @@
 {
-  "vintage_date": "2026-11-28",
-  "run_timestamp": "2026-12-02T19:31:23Z",
-  "last_obs_date": "2026-11-28",
+  "vintage_date": "2026-12-07",
+  "run_timestamp": "2026-12-09T08:38:15Z",
+  "last_obs_date": "2026-12-07",
   "first_obs_date": "1990-01-07",
-  "n_obs": 1772,
-  "latest_wai_qoq": -1.0076,
-  "latest_wai_yoy": 2.838,
-  "latest_index": 115.0202,
+  "n_obs": 1773,
+  "latest_wai_qoq": 0.7498,
+  "latest_wai_yoy": 2.9623,
+  "latest_index": 115.092,
   "mfbdfm_version": "0.2.0.9000",
   "columns": [
     "date",
@@ -22,7 +22,7 @@
     "gdp_index"
   ],
   "weeks_per_quarter": 12,
-  "weeks_observed": 8,
+  "weeks_observed": 9,
   "forecast_end": "2026-12-28",
   "forecast_columns": [
     "date",
