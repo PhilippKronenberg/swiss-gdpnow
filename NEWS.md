@@ -19,6 +19,14 @@ they can be found quickly:
 Anything unmarked is repository infrastructure and does not affect what is
 published.
 
+## 2026-12-11
+
+- The staleness alarm now fires after 14 days instead of 365. The pipeline
+  publishes new data on the 1st, 8th, 15th and 22nd, so the data is at most 12
+  days old when the Monday check runs, and a single missed run makes the check
+  fail. The 365 days were for the frozen snapshot of 2026-10 (#17), which has
+  been replaced by live data.
+
 ## 2026-12-07
 
 - **Presentation** — "Data to" names the last day of the latest week. The model's

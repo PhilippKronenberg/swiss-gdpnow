@@ -694,18 +694,18 @@ if (existsSync(SERIES)) {
 // reason their authors cannot fix in the diff, which is how a gate teaches
 // people to route around it.
 //
-// THE THRESHOLD IS THE WHOLE DESIGN, and today it is deliberately loose. The
-// upstream input is a fixed snapshot ending 2026-04-07, so the vintage is
-// frozen on purpose and will not move until the pipeline is unparked (#17). A
-// threshold set to the cadence vintages are *expected* to arrive at would
-// therefore be red from the day it landed -- noise from the start, and a
-// permanently red scheduled job is one nobody reads. 365 days keeps the
-// mechanism in place and silent through the freeze, while still being short
-// enough that a year of no data is not allowed to pass unremarked.
+// THE THRESHOLD IS THE WHOLE DESIGN. vintage_date is the last day of the
+// latest week in the data. The pipeline runs on the 1st, 8th, 15th and 22nd of
+// each month (wai-pipeline, weekly.yml), and each run publishes data to the
+// day before. The longest gap between runs is from the 22nd to the 1st, so at
+// this Monday check the vintage is at most 11 days old in a 31-day month, or 12
+// if GitHub starts a scheduled run a day late. One missed run pushes it to at
+// least 15. 14 days therefore stays green while the pipeline runs and goes red
+// at the first Monday after a missed run.
 //
-// TIGHTEN THIS the day the pipeline resumes: the data is weekly, so a few weeks
-// is the honest number once vintages are actually arriving.
-const STALE_AFTER_DAYS = 365;
+// Until 2026-12 this was 365 days, because the input was a frozen snapshot
+// (#17). If the pipeline is ever paused on purpose again, loosen it here.
+const STALE_AFTER_DAYS = 14;
 
 if (checkStaleness) {
   const v = meta.vintage_date;
@@ -717,7 +717,7 @@ if (checkStaleness) {
     if (ageDays > STALE_AFTER_DAYS) {
       fail(`the published vintage is ${ageDays} days old (vintage_date ${v}), past the `
         + `${STALE_AFTER_DAYS}-day limit. Either the update pipeline has stopped and nobody `
-        + `noticed, or the freeze is still intentional and STALE_AFTER_DAYS in `
+        + `noticed, or it was paused on purpose and STALE_AFTER_DAYS in `
         + `tools/validate-data.mjs is the thing that needs revisiting.`);
     } else {
       note(`vintage_date ${v} is ${ageDays} days old; the limit is ${STALE_AFTER_DAYS} days.`);
